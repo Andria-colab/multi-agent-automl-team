@@ -1,0 +1,13 @@
+# Secrets & environment
+.env
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Note: outputs/ is intentionally NOT ignored — the execution log and final
+# report are graded deliverables.
